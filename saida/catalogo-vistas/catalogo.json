@@ -1,0 +1,189 @@
+[
+ {
+  "id": "01-aerea-geral",
+  "nome": "Aérea do conjunto",
+  "grupo": "geral",
+  "az": 0.65,
+  "el": 0.55,
+  "zoom": 0.62,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "02-aerea-aproximada",
+  "nome": "Aproximação aérea",
+  "grupo": "geral",
+  "az": 0.65,
+  "el": 0.5,
+  "zoom": 1.15,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "03-fachada-frontal",
+  "nome": "Fachada frontal reta",
+  "grupo": "reta",
+  "az": 0.0,
+  "el": 0.015,
+  "zoom": 1.05,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "04-fachada-lateral",
+  "nome": "Fachada lateral reta",
+  "grupo": "reta",
+  "az": 1.5708,
+  "el": 0.015,
+  "zoom": 1.05,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "05-fachada-posterior",
+  "nome": "Fachada posterior reta",
+  "grupo": "reta",
+  "az": 3.1416,
+  "el": 0.015,
+  "zoom": 1.05,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "06-planta-topo",
+  "nome": "Vista de cima (planta)",
+  "grupo": "topo",
+  "az": 0.0,
+  "el": 1.565,
+  "zoom": 1.0,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "07-isometrica",
+  "nome": "Isométrica",
+  "grupo": "isometrica",
+  "az": 0.7854,
+  "el": 0.615,
+  "zoom": 1.0,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "08-corte-isometrico",
+  "nome": "Corte isométrico (casa de boneca)",
+  "grupo": "isometrica",
+  "az": 0.65,
+  "el": 0.8,
+  "zoom": 1.15,
+  "foco": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "corte_m": 8.38
+ },
+ {
+  "id": "09-proxima-canto",
+  "nome": "Próxima · canto da fachada",
+  "grupo": "proxima",
+  "az": 0.65,
+  "el": 0.22,
+  "zoom": 1.0,
+  "foco": [
+   0.55,
+   1,
+   0,
+   0.7,
+   0.55,
+   1
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "10-proxima-cobertura",
+  "nome": "Próxima · cobertura e pérgola",
+  "grupo": "proxima",
+  "az": 2.0,
+  "el": 0.75,
+  "zoom": 1.0,
+  "foco": [
+   0,
+   1,
+   0.75,
+   1,
+   0,
+   0.45
+  ],
+  "corte_m": null
+ },
+ {
+  "id": "11-nivel-rua",
+  "nome": "Nível da rua",
+  "grupo": "proxima",
+  "az": 0.4,
+  "el": 0.03,
+  "zoom": 1.0,
+  "foco": [
+   0.2,
+   0.8,
+   0,
+   0.45,
+   0.6,
+   1
+  ],
+  "corte_m": null
+ }
+]

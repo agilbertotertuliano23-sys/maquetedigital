@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.pyc
+# referências de terceiros e gravações locais: não publicar
+saida/referencia-reel/
+saida/referencia-movimento/
