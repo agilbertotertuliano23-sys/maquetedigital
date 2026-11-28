@@ -1,4 +1,5 @@
 import {materials,phases} from './catalogo.mjs';
+import {iconLabel} from './icones-ui.mjs';
 const key='oficina-edicoes.v1',legado='oficina-teardown-edicoes.v1', $=id=>document.getElementById(id);
 export function validPiece(p){
  return p&&Object.hasOwn(materials,p.mat)&&Number.isInteger(p.stage)&&p.stage>=0&&p.stage<6
@@ -15,8 +16,8 @@ export function editing({current,refresh,feedback,choose,viewMode}){
  try{stored=JSON.parse(localStorage.getItem(key)||localStorage.getItem(legado)||'{}')||{}}catch{feedback('O armazenamento local está indisponível.')}
  function changes(){return stored[current().project.id]??{}}
  function save(){try{localStorage.setItem(key,JSON.stringify(stored));$('saveState').textContent='Alterações salvas neste navegador.'}catch{$('saveState').textContent='Gravação local indisponível. Baixe o CSV para guardar as peças.'}}
- function clearPick(){placing=false;$('model').classList.remove('placing');$('pick').textContent='Marcar X e Z na maquete'}
- function fresh(){editingKey=null;$('apply').textContent='Adicionar peça';$('delPiece').disabled=true;$('pieceNum').value='';clearPick()}
+ function clearPick(){placing=false;$('model').classList.remove('placing');$('pick').innerHTML=iconLabel('mira','Marcar X e Z na maquete')}
+ function fresh(){editingKey=null;$('apply').innerHTML=iconLabel('mais','Adicionar peça');$('delPiece').disabled=true;$('pieceNum').value='';clearPick()}
  function commit(id,p){
   const old=changes();history.push(old);if(history.length>25)history.shift();
   stored[current().project.id]={...old,[id]:p};save();fresh();refresh();$('undo').disabled=false;
@@ -48,14 +49,13 @@ export function editing({current,refresh,feedback,choose,viewMode}){
   if(!entry){feedback('Informe um número de peça do modelo completo.');return}
   editingKey=entry.key;const p=entry.p;material(p.mat);
   for(const k of ['stage','w','h','d','x','z','rx','ry','rz'])$(k).value=p[k];$('baseY').value=p.y-p.h/2;
-  $('apply').textContent='Aplicar à peça '+$('pieceNum').value;$('delPiece').disabled=false;
+  $('apply').innerHTML=iconLabel('mais','Aplicar à peça '+$('pieceNum').value);$('delPiece').disabled=false;
  };
  $('newPiece').onclick=fresh;$('delPiece').onclick=()=>{if(editingKey){commit(editingKey,null);feedback('Peça excluída. Você pode desfazer.')}};
  $('undo').onclick=()=>{if(!history.length)return;stored[current().project.id]=history.pop();save();fresh();refresh();$('undo').disabled=!history.length};
- $('blank').onclick=()=>choose('livre');$('pick').onclick=()=>{if(placing){clearPick();return}placing=true;viewMode('planta');$('model').classList.add('placing');$('pick').textContent='Cancelar marcação';feedback('Toque na planta para posicionar a peça.')};
+ $('blank').onclick=()=>choose('livre');$('pick').onclick=()=>{if(placing){clearPick();return}placing=true;viewMode('planta');$('model').classList.add('placing');$('pick').innerHTML=iconLabel('fechar','Cancelar marcação');feedback('Toque na planta para posicionar a peça.')};
  return {changes,reset,clearPick,material,place(e,view){
   if(!placing)return false;const [x,z]=view.hit(e.clientX,e.clientY,Number($('baseY').value));
   $('x').value=x;$('z').value=z;clearPick();feedback('Posição definida em mm. Confira e aplique a peça.');return true;
  }};
 }
-

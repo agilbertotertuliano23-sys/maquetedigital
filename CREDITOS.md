@@ -4,6 +4,18 @@
 - **Base da skill:** [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) (MIT).
 - **Bibliotecas:** esbuild (MIT), JetBrains Mono e Inter (SIL OFL 1.1).
 
+O modelo **Loft 18 · Mini Office** usa a geometria e as cores do FBX fornecido em `free-loft-18-mini-office-voptimization.zip`. Os acabamentos e o mobiliário da coleção arquitetônica têm como referência o projeto local **WEB-Maquete3D-IlusaoDigital**.
+
+## Mobiliário da atualização
+
+Os dez modelos novos vieram do [acervo de móveis e objetos da Poly Haven](https://polyhaven.com/models). A [licença CC0 1.0 do acervo](https://polyhaven.com/license) permite uso comercial e redistribuição sem exigir atribuição. Os identificadores das fontes correspondem às páginas de download:
+
+- [Sofá](https://polyhaven.com/a/sofa_02), [poltrona](https://polyhaven.com/a/modern_arm_chair_01) e [cadeira](https://polyhaven.com/a/dining_chair_02)
+- [Mesa de centro](https://polyhaven.com/a/modern_coffee_table_01), [mesa lateral](https://polyhaven.com/a/side_table_01) e [mesa redonda](https://polyhaven.com/a/round_wooden_table_01)
+- [Aparador](https://polyhaven.com/a/modern_wooden_cabinet), [estante](https://polyhaven.com/a/wooden_bookshelf_worn), [escrivaninha](https://polyhaven.com/a/metal_office_desk) e [vaso](https://polyhaven.com/a/ceramic_vase_04)
+
+Casa do Pátio e Ateliê Norte combinam esses móveis com arquitetura, marcenaria, luminárias, vegetação e acabamentos gerados na Oficina.
+
 ## Licença das partes copiadas da skill (MIT)
 
 ```

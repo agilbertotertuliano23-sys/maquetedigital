@@ -5,7 +5,10 @@ import {buildings} from './colecao/edificios.mjs';
 import {houses} from './colecao/casas.mjs';
 import {publicWorks} from './colecao/publicos.mjs';
 import {icons} from './colecao/icones.mjs';
-const builders={'Prédios e edifícios':buildings,'Casas':houses,'Espaços públicos':publicWorks,'Construções icônicas':icons};
+import {buildLoft} from './colecao/loft.mjs';
+import {buildAmbiente} from './colecao/ambientes.mjs';
+import {buildVaranda} from './colecao/varanda.mjs';
+const builders={'Prédios e edifícios':buildings,'Casas':houses,'Espaços públicos':publicWorks,'Construções icônicas':icons,'Interiores':buildAmbiente};
 
 export function builder(){
  const parts=[];
@@ -32,6 +35,8 @@ export function builder(){
 export function build(p){
  const b=builder();
  if(p.id==='atlas')urban(b,p);
+ else if(p.id==='mini-office')buildLoft(b);
+ else if(p.id==='varanda-ceramica')buildVaranda(b);
  else if(p.category)builders[p.category](b,p);
  else if(p.id!=='livre')study(b,p);
  return b.parts;

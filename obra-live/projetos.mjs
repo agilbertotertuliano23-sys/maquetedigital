@@ -1,5 +1,8 @@
 // As dimensões descrevem as interpretações construídas nesta oficina.
 import {collection} from './colecao/referencias.mjs';
+import {loftProject} from './colecao/loft.mjs';
+import {ambientes} from './colecao/ambientes.mjs';
+import {varanda} from './colecao/varanda.mjs';
 const entries=[
  ['atlas','Edifício do terraço','Gravação de referência','',45720,30480,4,3900,'Pórticos regulares, fachada modulada, caixa de escada lateral e terraço com pérgola. A leitura aproximada de 150 pés orienta o comprimento. As demais cotas e materiais são adotados.'],
  ['biblioteca','Biblioteca de Newbern','Newbern Library','newbern-library',12800,7200,1,3500,'O antigo banco de tijolos recebeu uma biblioteca e um jardim de leitura. O estudo reúne a casca de alvenaria, estantes e um deck lateral.'],
@@ -24,6 +27,6 @@ const entries=[
  ['festival','Pavilhão de Moundville','Moundville Archaeological Park Community Pavilion','moundville-archaeological-park-community-pavilion',18000,12000,1,3800,'O abrigo reúne telhado de duas águas e forro borboleta. A vista explodida revela os dois planos com inclinações opostas.']
 ];
 export const projects=entries.map(([id,name,original,slug,w,d,n,h,note])=>({id,name,original,w,d,n,h,note,url:slug?'https://ruralstudio.org/project/'+slug+'/':null}));
-projects.push(...collection);
+projects.push(...collection,loftProject,...ambientes,varanda);
 projects.push({id:'livre',name:'Terreno livre',original:'Projeto autoral',w:16000,d:12000,n:1,h:3000,note:'Escolha um material, defina a seção e coloque a primeira peça pelas coordenadas ou sobre a planta.'});
 

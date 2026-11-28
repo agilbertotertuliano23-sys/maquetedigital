@@ -6,6 +6,10 @@ Oficina 3D de construção: coleção de edifícios, casas e interiores montados
 
 Dê dois cliques em `iniciar.bat` (servidor local na porta **18932**) ou abra direto `saida/dist/obra-live.html`. É um HTML autossuficiente, com código, fontes e estilos embutidos, e funciona offline por `file://`.
 
+O **Loft 18 · Mini Office** fica em **Modelos → Interiores** e abre em corte mobiliado. Clique em **Ver interior** para alternar entre o térreo e a vista externa. O endereço `saida/dist/obra-live.html?modelo=mini-office` abre o escritório diretamente. A malha e o atlas de cores do FBX estão embutidos no HTML.
+
+Em **Modelos → Interiores**, **Casa do Pátio** e **Ateliê Norte** abrem em planta mobiliada. O seletor junto a **Ver interior** enquadra cada cômodo em corte. Os móveis novos têm malha e mapas de cor, relevo e rugosidade embutidos. Os mesmos modelos aparecem nas demais obras que usam essas peças.
+
 ## Estrutura
 
 ```
@@ -21,7 +25,7 @@ saida/                página gerada (dist/), levantamentos CSV, pranchas e víd
 ```
 npm install                          # só numa máquina nova (esbuild + fontes)
 node ferramentas/build.mjs           # gera saida/dist/obra-live.html
-node qa/obra-quantitativos.mjs       # quantitativos → saida/levantamentos/
+node qa/obra-quantitativos.mjs --exportar  # quantitativos → saida/levantamentos/
 python qa/obra-render.py             # miniaturas e ícones (precisa de moderngl, numpy, Pillow)
 ```
 

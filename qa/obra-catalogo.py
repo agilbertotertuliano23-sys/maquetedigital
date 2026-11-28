@@ -67,10 +67,10 @@ def main():
     catalogo = []
     for vid, nome, grupo, az, el, zoom, foco, corte in VISTAS:
         caixa = recorte(b, foco)
-        cut = b[2] + (b[3] - b[2]) * .45 if corte == 'meio' else 10000.
+        cut = 13.45 if corte == 'meio' else 10000.
         cam = camera(caixa, az, el, zoom, W / H)
         for sufixo, real in (('com', 1.), ('sem', 0.)):
-            R.draw(fbo, groups, dict(build=6.1, real=real, photoMix=0., cut=cut, environment=0. if grupo == 'reta' else 1., **cam)).save(out / f'{vid}-{sufixo}.png')
+            R.draw(fbo, groups, dict(build=6.1, real=real, photoMix=0., cut=cut, environment=0. if grupo == 'reta' else 1., **cam), scene['sun'] if real else None).save(out / f'{vid}-{sufixo}.png')
         catalogo.append(dict(id=vid, nome=nome, grupo=grupo, az=round(az, 4), el=round(el, 4), zoom=zoom,
                              foco=list(foco), corte_m=None if cut > 9999 else round(cut, 2)))
         print(vid)

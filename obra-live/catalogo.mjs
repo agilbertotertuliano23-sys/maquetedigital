@@ -3,6 +3,12 @@
 import {collectionMaterials} from './colecao/biblioteca.mjs';
 export const materials = collectionMaterials();
 const families = [
+ ['Terra e madeira','#965d40',[
+ ['linhaMadeira','Linha de massaranduba · 6 × 12 cm','m',3000,120,60],
+ ['caibro50','Caibro · 2 × 1 pol.','m',3000,50,25],
+ ['ripa10','Ripa de peroba · 1 × 5 cm','m',3000,10,50]]],
+ ['Cerâmica colonial','#bd714e',[['colonial','Telha colonial · capa e canal','un',200,62,440,'capaCer']]],
+ ['Assentamento','#c4baa7',[['massa14','Argamassa de cimento e areia · 1:4','m³',200,10,86]]],
  ['Concreto e bases','#cbdce4',[
  ['sapata','Sapata isolada','m³',1500,550,1500],['lastro','Lastro de concreto magro','m³',1650,60,1650],['radier','Placa de fundação','m³',6000,200,4000],['pilar','Pilar de concreto','m³',420,3600,420],['viga','Viga de concreto','m³',5580,580,300],['laje','Painel de laje maciça','m³',6000,180,4000],['patamar','Patamar de escada','m³',3000,150,1400],['degrau','Degrau pré-moldado','un',1350,165,285],['meiofio','Guia de concreto','m',1000,300,150],['paver','Paver retangular','un',200,60,100],['banco','Banco pré-moldado','un',1800,440,500]]],
  ['Metais e perfis','#6f92a9',[
